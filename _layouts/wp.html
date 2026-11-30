@@ -2,16 +2,12 @@
 layout: single
 classes: wide
 ---
-
 {{ content }}
-
-<h5>Working Papers</h5>
-
-
-<div class="jtitle"><strg>[New]</strg> <a href="/files/paper/CreditDriven5.pdf">
-  The Credit-Driven Business Cycles in Korea: How Important is the Credit Supply Channel? (with N. Lee), 2023.1 [R&R, International Journal of Finance and Economics]</a></div>
-
-<div class="jtitle"> <a href="https://etd.ohiolink.edu/apexprod/rws_etd/send_file/send?accession=osu1283852949&disposition=inline"> Financial Frictions, Intersectoral Adjustment Costs and News-Driven Business Cycles, 2010</a></div>
-
-<div class="jtitle"> <a href="https://etd.ohiolink.edu/apexprod/rws_etd/send_file/send?accession=osu1283852949&disposition=inline">Financial and Real Frictions as Sources of Business Fluctuations, 2010</a></div>
-
+<h1 class="academic-heading">Working Papers</h1>
+{% for paper in site.data.current_working_papers %}
+<div class="research-item"><div class="research-title">{{ paper.title }}</div><div class="research-meta">{{ paper.date }}</div></div>
+{% endfor %}
+<div class="research-item"><div class="research-title"><a href="{{ '/files/paper/CreditDriven5.pdf' | relative_url }}">The Credit-Driven Business Cycles in Korea: How Important is the Credit Supply Channel?</a></div><div class="research-meta">with N. Lee · Jan. 2023 · Earlier working-paper version</div></div>
+<h2>Earlier Research</h2>
+<div class="research-item"><div class="research-title"><a href="https://etd.ohiolink.edu/apexprod/rws_etd/send_file/send?accession=osu1283852949&amp;disposition=inline">Financial Frictions, Intersectoral Adjustment Costs and News-Driven Business Cycles</a></div><div class="research-meta">2010</div></div>
+<div class="research-item"><div class="research-title"><a href="https://etd.ohiolink.edu/apexprod/rws_etd/send_file/send?accession=osu1283852949&amp;disposition=inline">Financial and Real Frictions as Sources of Business Fluctuations</a></div><div class="research-meta">2010</div></div>
