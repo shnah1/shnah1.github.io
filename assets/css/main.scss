@@ -43,3 +43,10 @@ body { color: #222; background: #fff; font-family: -apple-system, BlinkMacSystem
 @media (min-width: 64em) { .sidebar { width: 22%; opacity: 1; } .wide .page { width: 76%; padding-right: 0; } }
 @media (max-width: 63.99em) { .academic-photo-blank { display: none; } .academic-heading { font-size: 1.6rem; } }
 @media print { .masthead, .sidebar, .page__footer, .cv-controls { display: none !important; } .page, .wide .page { width: 100%; padding: 0; } }
+
+/* Single-column academic site: navigation without a separate site title. */
+.masthead__inner-wrap, #main, .page__footer footer { max-width: 1000px; }
+.greedy-nav .visible-links { justify-content: flex-start; }
+.greedy-nav .visible-links li:first-child a { margin-left: 0; }
+#main > .page:first-child { float: none; width: 100%; padding-right: 0; }
+#main > .archive:first-child { float: none; width: 100%; padding-right: 0; }
