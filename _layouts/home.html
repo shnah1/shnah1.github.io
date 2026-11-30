@@ -2,23 +2,15 @@
 layout: single
 classes: wide
 ---
-
 {{ content }}
-<h3>Homepage of Seungho Nah(나승호)</h3>
-<div class="norm">Hi! I am an economist specialized in macroeconomics.</div>
-<h3 class="archive__subtitle">{{ site.data.ui-text[site.locale].recent_posts | default: "Recent Posts" }}</h3>
-
-{% if paginator %}
-  {% assign posts = paginator.posts %}
-{% else %}
-  {% assign posts = site.posts %}
-{% endif %}
-
-{% assign entries_layout = page.entries_layout | default: 'list' %}
-<div class="entries-{{ entries_layout }}">
-  {% for post in posts %}
-    {% include archive-single.html type=entries_layout %}
-  {% endfor %}
-</div>
-
-{% include paginator.html %}
+<h1 class="academic-heading">Seungho Nah (나승호)</h1>
+<p class="academic-subtitle">Director, Office of Bank Examination<br>Bank of Korea</p>
+<p>I am an economist at the Bank of Korea. My main fields are macroeconomics and econometrics, with interests in business cycles, economic development, and Korean economic history.</p>
+<p>I joined the Bank of Korea in 1996 and received my Ph.D. in Economics from The Ohio State University in 2010.</p>
+<p class="academic-links"><a href="{{ '/cv/' | relative_url }}">Curriculum Vitae · 이력서</a> <span aria-hidden="true">|</span> <a href="mailto:shnah1@gmail.com">Email</a></p>
+<h2>Recent Working Papers</h2>
+{% for paper in site.data.current_working_papers %}
+<div class="research-item"><div class="research-title">{{ paper.title }}</div><div class="research-meta">{{ paper.date }}</div></div>
+{% endfor %}
+<p><a href="{{ '/wp/' | relative_url }}">View all working papers &rarr;</a></p>
+<p><a href="{{ '/post/bio/' | relative_url }}">Biography</a></p>
