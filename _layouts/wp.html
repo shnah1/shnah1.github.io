@@ -5,7 +5,16 @@ classes: wide
 {{ content }}
 <h1 class="academic-heading">Working Papers</h1>
 {% for paper in site.data.current_working_papers %}
-<div class="research-item"><div class="research-title">{{ paper.title }}</div><div class="research-meta">{{ paper.date }}</div></div>
+<div class="research-item">
+  <div class="research-title">{{ paper.title }}</div>
+  <div class="research-meta">{{ paper.date }}</div>
+  {% if paper.abstract %}
+  <details class="research-abstract" style="margin-top: 0.4em;">
+    <summary style="cursor: pointer; font-weight: 600; width: fit-content;">Abstract</summary>
+    <div style="margin-top: 0.6em;">{{ paper.abstract | markdownify }}</div>
+  </details>
+  {% endif %}
+</div>
 {% endfor %}
 <div class="research-item"><div class="research-title"><a href="{{ '/files/paper/CreditDriven5.pdf' | relative_url }}">The Credit-Driven Business Cycles in Korea: How Important is the Credit Supply Channel?</a></div><div class="research-meta">with N. Lee · Jan. 2023 · Earlier working-paper version</div></div>
 <h2>Earlier Research</h2>
